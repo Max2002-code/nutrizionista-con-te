@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutrizionista - Dr.ssa Canaponi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <meta name="google-site-verification" content="KL28Gkv2a3VatYo12HyfuZ1yfb6mmGhfYgu2NPFDzfE" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- Font Awesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet">
+
+<body>
+
+    <body class="animate__animated animate__fadeIn animate__slow"></body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <img src="Sara Canaponi.jpeg" alt="Dottore" width="40" height="40" class="me-2 rounded-circle">
+                Dr. ssa Canaponi
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">Chi sono</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servizi">Servizi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#appuntamenti">Appuntamenti</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#recensioni">Recensioni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#diete">Diete</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ✅ Script per chiudere la navbar se:
+     - Clicchi su un link
+     - Riclicchi sul bottone della tendina -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            const navbarCollapse = document.getElementById('navbarNav');
+            const toggler = document.querySelector('.navbar-toggler');
+
+            // Chiudi navbar quando clicchi su un link
+            navLinks.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                    if (bsCollapse) {
+                        bsCollapse.hide();
+                    }
+                });
+            });
+
+            // Chiudi navbar se è già aperta e clicchi di nuovo sulla tendina
+            toggler.addEventListener('click', function () {
+                const isShown = navbarCollapse.classList.contains('show');
+                const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
+                if (isShown) {
+                    bsCollapse.hide();
+                }
+            });
+        });
+    </script>
+
+    <!-- Chi sono -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-6 text-center">
+                    <img src="Sara Canaponi.jpeg" class="img-fluid rounded shadow-lg"
+                        alt="Dr.ssa Canaponi - Nutrizionista" style="max-height: 550px; object-fit: cover;">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="text-primary-custom display-5 fw-bold mb-4">Chi sono</h2>
+                    <p class="fs-5 mb-3">
+                        Sono una <strong>Biologa Nutrizionista</strong> iscritta all’<strong>Albo dei Biologi del Lazio
+                            e dell’Abruzzo</strong> (AA_100115).
+                    </p>
+                    <p class="fs-5 mb-3">
+                        Lavoro come libera professionista (P.IVA <strong>17138901008</strong>) in collaborazione con
+                        centri sportivi e farmacie.
+                    </p>
+                    <p class="fs-5 mb-3">
+                        Mi sono appassionata all’alimentazione e alla nutrizione umana, con formazione negli ambiti
+                        ospedaliero, ambulatoriale e clinico-privato.
+                    </p>
+                    <ul class="list-unstyled fs-6 mt-4">
+                        <li><i class="bi bi-check-circle-fill text-primary-custom me-2"></i>Laurea in Scienze
+                            dell'Alimentazione e della Nutrizione Umana – Università Campus Bio-Medico (Roma)</li>
+                        <li><i class="bi bi-check-circle-fill text-primary-custom me-2"></i>Iscritta all’Ordine
+                            Nazionale dei Biologi</li>
+                        <li><i class="bi bi-check-circle-fill text-primary-custom me-2"></i>Specializzazione in
+                            nutrizione clinica e sportiva</li>
+                        <li><i class="bi bi-check-circle-fill text-primary-custom me-2"></i>Esperienza con adulti,
+                            adolescenti e bambini</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servizi -->
+    <section id="servizi" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center text-primary-custom display-5 fw-bold mb-5">I miei Servizi</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Valutazione dello stato nutrizionale e della
+                            composizione corporea</h5>
+                        <p class="text-muted">Colloqui individuali per valutare le tue abitudini e costruire un piano
+                            alimentare personalizzato e sostenibile.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Educazione alimentare personalizzata</h5>
+                        <p class="text-muted">Percorsi educativi per imparare a mangiare bene in modo consapevole, anche
+                            fuori casa o con poco tempo.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Percorsi di dimagrimento per sovrappeso e obesità
+                        </h5>
+                        <p class="text-muted">Supporto nutrizionale per migliorare performance, recupero muscolare e
+                            composizione corporea in modo efficace.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Diete low carb e chetogeniche</h5>
+                        <p class="text-muted">Percorsi educativi per imparare a mangiare bene in modo consapevole, anche
+                            fuori casa o con poco tempo.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Alimentazione per allergie e intolleranze
+                            alimentari</h5>
+                        <p class="text-muted">Piani equilibrati per accompagnare le donne in gravidanza e in fase di
+                            allattamento, garantendo salute e benessere.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Alimentazione per patologie e disfunzioni ormonali,
+                            diete e insulino-resistenza - dislipidemie patologie cardiovascolari - patologie tiroidee -
+                            PCOS</h5>
+                        <p class="text-muted">Monitoraggio continuo per mantenere la motivazione, correggere le
+                            abitudini e consolidare i risultati nel tempo.</p>
+                    </div>
+                </div>
+
+                <!-- Nuove 3 card -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Alimentazione della donna: gravidanza -
+                            allattamento - menopausa</h5>
+                        <p class="text-muted">Piani equilibrati per accompagnare le donne in queste fasi della vita,
+                            garantendo salute e benessere.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Nutrizione sportiva</h5>
+                        <p class="text-muted">Supporto nutrizionale per migliorare performance, recupero muscolare e
+                            composizione corporea in modo efficace.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-box p-4 rounded shadow-sm h-100 bg-light">
+                        <h5 class="fw-bold mb-2 text-primary-custom">Alimentazione vegetariana e vegana</h5>
+                        <p class="text-muted">Consulenze e piani alimentari per una dieta vegetariana o vegana
+                            equilibrata e completa.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Appuntamenti -->
+    <!-- Sezione Appuntamenti -->
+    <section id="appuntamenti" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="text-primary-custom display-5 fw-bold">Prenota un Appuntamento</h2>
+                <p class="text-muted fs-5 mt-3">
+                    Consulta la mia disponibilità in tempo reale e prenota il tuo incontro.
+                    Gli orari già occupati vengono automaticamente bloccati.
+                </p>
+            </div>
+
+            <!-- Calendly Embed -->
+            <div class="calendar-wrapper p-4 bg-white rounded shadow-sm">
+                <div class="calendly-wrapper">
+                    <div class="calendly-inline-widget" data-url="https://calendly.com/nutrizionistaconte"
+                        style="min-width:320px; height:700px;"></div>
+                </div>
+            </div>
+            <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+
+            <div class="text-center mt-4">
+                <a href="mailto:canaponi.nutrizionista@gmail.com" class="btn btn-outline-primary-custom px-4 me-2">
+                    <i class="fas fa-envelope me-2"></i> Scrivimi
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Font Awesome per le icone -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+
+
+
+
+    <!-- Recensioni -->
+    <section id="recensioni" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-primary-custom display-5">Cosa dicono di me</h2>
+
+            <div class="row justify-content-center gy-4">
+                <!-- Recensione 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 bg-white shadow-sm rounded h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" class="rounded-circle me-3"
+                                width="50" height="50" alt="Giulia Neri">
+                            <div>
+                                <h6 class="mb-0 fw-semibold">Giulia Neri</h6>
+                                <small class="text-muted">28 Gennaio 2025</small>
+                            </div>
+                        </div>
+                        <div class="text-warning mb-2">★★★★★</div>
+                        <p class="fst-italic text-secondary mb-0">“La dottoressa Rossi è un punto di riferimento.
+                            Professionale, empatica e sempre attenta alle esigenze del paziente. Mi ha seguita passo
+                            dopo passo con risultati eccellenti.”</p>
+                    </div>
+                </div>
+
+                <!-- Recensione 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 bg-white shadow-sm rounded h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle me-3"
+                                width="50" height="50" alt="Luca Verdi">
+                            <div>
+                                <h6 class="mb-0 fw-semibold">Luca Verdi</h6>
+                                <small class="text-muted">5 Febbraio 2025</small>
+                            </div>
+                        </div>
+                        <div class="text-warning mb-2">★★★★★</div>
+                        <p class="fst-italic text-secondary mb-0">“Percorso nutrizionale ben studiato e spiegato con
+                            grande chiarezza. Mi sono sentito ascoltato e seguito con cura.”</p>
+                    </div>
+                </div>
+
+                <!-- Recensione 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 bg-white shadow-sm rounded h-100">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle me-3"
+                                width="50" height="50" alt="Maria Bianchi">
+                            <div>
+                                <h6 class="mb-0 fw-semibold">Maria Bianchi</h6>
+                                <small class="text-muted">1 Gennaio 2024</small>
+                            </div>
+                        </div>
+                        <div class="text-warning mb-2">★★★★★</div>
+                        <p class="fst-italic text-secondary mb-0">“Mi ha aiutata a ritrovare l’equilibrio e il
+                            benessere. Ottimi risultati e tanta umanità. La consiglio davvero!”</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TrustIndex badge / optional -->
+            <div class="text-center mt-5 text-muted small">
+                Recensioni verificate da <img src="https://cdn.trustindex.io/assets/platform/Google/logo.svg"
+                    alt="Google" height="20" class="ms-1">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Diete -->
+    <section id="diete" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center text-primary-custom display-5 fw-bold mb-5">Diete Personalizzate</h2>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-primary-custom card-hover text-center">
+                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top img-fixed" alt="Dieta Sportiva">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <h5 class="card-title text-primary-custom fw-bold">Dieta Sportiva</h5>
+                            <div class="stars mb-3" aria-label="Valutazione 5 stelle">
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                            </div>
+                            <p class="card-text text-muted fst-italic">“Mi ha aiutato a migliorare le mie performance in
+                                gara!”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-primary-custom card-hover text-center">
+                        <img src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top img-fixed" alt="Dieta Vegetariana">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <h5 class="card-title text-primary-custom fw-bold">Dieta Vegetariana</h5>
+                            <div class="stars mb-3" aria-label="Valutazione 5 stelle">
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                            </div>
+                            <p class="card-text text-muted fst-italic">“Perfetta per il mio stile di vita e
+                                gustosissima!”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-primary-custom card-hover text-center">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top img-fixed" alt="Dieta Dimagrimento">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <h5 class="card-title text-primary-custom fw-bold">Dieta Dimagrimento</h5>
+                            <div class="stars mb-3" aria-label="Valutazione 5 stelle">
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Stella oro" />
+                            </div>
+                            <p class="card-text text-muted fst-italic">“Finalmente ho raggiunto il mio peso ideale senza
+                                rinunce!”</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Footer completo -->
+    <footer class="bg-primary-custom text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+
+                <!-- Sezione Contatti -->
+                <div class="col-md-6 mb-4 text-center text-md-start">
+                    <h4 class="mb-3">Contatti</h4>
+                    <p class="mb-1"><strong>Email:</strong>
+                        <a href="mailto:canaponi.nutrizionista@gmail.com"
+                            class="text-white">canaponi.nutrizionista@gmail.com</a>
+                    </p>
+                    <p class="mb-1"><strong>Telefono:</strong>
+                        <a href="tel:+393315355769" class="text-white">+39 3315355769
+                        </a>
+                    </p>
+                    <p class="mb-3"><strong>Indirizzo:</strong> Via Casilina, 2191 00132 Roma (RM) </p>
+
+                    <!-- Icone social -->
+                    <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-3">
+                        <a href="https://wa.me/3315355769" target="_blank" aria-label="WhatsApp">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="WhatsApp" width="32"
+                                height="32">
+                        </a>
+                        <a href="https://www.facebook.com/tua-pagina" target="_blank" aria-label="Facebook">
+                            <img src="https://cdn-icons-png.flaticon.com/512/145/145802.png" alt="Facebook" width="32"
+                                height="32">
+                        </a>
+                        <a href="https://www.instagram.com/tuo-profilo" target="_blank" aria-label="Instagram">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"
+                                width="32" height="32">
+                        </a>
+                        <a href="https://www.linkedin.com/in/tuo-profilo" target="_blank" aria-label="LinkedIn">
+                            <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="LinkedIn" width="32"
+                                height="32">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sezione Mappa -->
+                <div class="col-md-6 text-center text-md-end">
+                    <h4 class="mb-3 text-center text-md-start">Dove mi trovo</h4>
+                    <div class="map-responsive shadow rounded overflow-hidden"
+                        style="overflow:hidden; padding-bottom:56.25%; position:relative; height:0;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d11884.535828613503!2d12.67614812284349!3d41.86846426902949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x132f7dc2ea95307f%3A0x8a3d0a7c052b43ae!2sVia%20Casilina%2C%202191%2C%2000132%20Roma%20RM!3m2!1d41.865606799999995!2d12.7005409!5e0!3m2!1sit!2sit!4v1756065351424!5m2!1sit!2sit"
+                            width="100%" height="100%" style="border:0; position:absolute; top:0; left:0;"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Linea divisoria -->
+            <hr class="my-4 text-light" />
+
+            <!-- Copyright -->
+            <div class="text-center mt-3">
+                <small>© 2025 Berlingeri Massimo - Tutti i diritti riservati</small>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.trustindex.io/loader.js" async></script>
+    <script>AOS.init();</script>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Questo sito utilizza cookie per migliorare la tua esperienza. <a href="/privacy" target="_blank">Leggi la
+                privacy policy</a>.</p>
+        <button id="accept-cookies">Accetto</button>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const banner = document.getElementById("cookie-banner");
+            const acceptBtn = document.getElementById("accept-cookies");
+            if (!localStorage.getItem("cookieAccepted")) {
+                banner.style.display = "flex";
+            }
+            acceptBtn.addEventListener("click", function () {
+                localStorage.setItem("cookieAccepted", "true");
+                banner.style.display = "none";
+            });
+        });
+    </script>
+
+</body>
+
+</html>
